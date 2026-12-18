@@ -1,0 +1,27 @@
+column,description,source_column,fill_rate_2026
+denue_id,INEGI DENUE numeric identifier for the record,id,1.0000
+clee,INEGI statistical key (CLEE) identifying the establishment and linking branches of one firm; join key for the 2025-2026 changes file,clee,1.0000
+establishment_name,"Trade / exterior name as published (Spanish, upper case in source); e-mail-shaped strings redacted",nom_estab,1.0000
+legal_name,Legal name (razón social); blank where the owner is a natural person (INEGI withholds it),raz_social,0.2107
+scian_code,6-digit SCIAN activity class code (main activity),codigo_act,1.0000
+activity_name_es,SCIAN activity class name in Spanish,nombre_act,1.0000
+sector_code,"2-digit SCIAN sector code (31/32/33 = manufacturing, 48/49 = transport)",derived,1.0000
+sector_name_en,Sector name in English (NAICS trilateral titles),derived,1.0000
+subsector_code,3-digit SCIAN subsector code,derived,1.0000
+subsector_name_en,Subsector name in English (TEMANASHI translation of SCIAN title),derived,1.0000
+employees_band,"Employees band as published, e.g. '0 a 5 personas'",per_ocu,1.0000
+employees_min,Lower bound of the employees band,derived,1.0000
+employees_max,Upper bound of the employees band; blank for '251 y más',derived,0.9978
+establishment_type_en,Fixed / Semi-fixed,tipoUniEco,1.0000
+neighborhood,Neighborhood (colonia / asentamiento) name,nomb_asent,1.0000
+locality,Locality name,localidad,1.0000
+municipality_code,5-digit state+municipality statistical code,cve_ent+cve_mun,1.0000
+municipality,Municipality name (alcaldía in Mexico City),municipio,1.0000
+state_code,2-digit INEGI state code,cve_ent,1.0000
+state_name,State name,entidad,1.0000
+state_iso,ISO 3166-2:MX state code,derived,1.0000
+postal_code,5-digit postal code,cod_postal,0.9994
+latitude,Latitude as published,latitud,1.0000
+longitude,Longitude as published,longitud,1.0000
+date_added,Year-month the unit entered DENUE/RENEM (YYYY-MM),fecha_alta,1.0000
+edition,DENUE edition of this row (2026-05),derived,1.0000
