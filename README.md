@@ -1,3 +1,8 @@
+<!-- funnel-cta-2026-12-18 -->
+> **Free sample, no checkout:** [mexico-denue-establishments-free-sample.zip](https://temanashi.pages.dev/en/data/mexico-denue-establishments/download/mexico-denue-establishments-free-sample.zip) — Aguascalientes: 71,871 establishments, full schema.
+> **Full dataset: $59 one-time** (no subscription) — [get it on Gumroad](https://temanashi.gumroad.com/l/tnrdkk?utm_source=github&utm_medium=sample&utm_campaign=mexico-denue-establishments). 6,138,075 establishments, all 32 states, plus the 2025-2026 diff (1,187,100 new / 1,146,706 disappeared).
+> **Refund:** full refund if the delivered files do not match the facts on the product page.
+
 # Mexico Establishments — DENUE in English (Free Sample)
 
 Free Aguascalientes slice (71,871 establishments, full 26-column schema) of the
